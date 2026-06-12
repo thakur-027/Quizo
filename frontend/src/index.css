@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Quizo colour palette — indigo/violet primary on near-white */
+    --background: 248 250 252;       /* slate-50 */
+    --foreground: 15 23 42;          /* slate-900 */
+
+    --card: 255 255 255;
+    --card-foreground: 15 23 42;
+
+    --primary: 239 68 68;            /* use HSL below */
+    --primary-foreground: 255 255 255;
+
+    --secondary: 241 245 249;        /* slate-100 */
+    --secondary-foreground: 15 23 42;
+
+    --muted: 241 245 249;
+    --muted-foreground: 100 116 139; /* slate-500 */
+
+    --accent: 238 242 255;           /* indigo-50 */
+    --accent-foreground: 67 56 202;  /* indigo-700 */
+
+    --destructive: 239 68 68;
+    --destructive-foreground: 255 255 255;
+
+    --border: 226 232 240;           /* slate-200 */
+    --input: 226 232 240;
+    --ring: 99 102 241;              /* indigo-500 */
+
+    --radius: 0.625rem;
+  }
+
+  /* Override with actual HSL values that ShadCN components expect */
+  :root {
+    --background: 210 40% 98%;
+    --foreground: 222 47% 11%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+
+    --primary: 238 84% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 222 47% 11%;
+
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 234 89% 95%;
+    --accent-foreground: 238 84% 36%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 238 84% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
